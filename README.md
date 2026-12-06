@@ -30,3 +30,28 @@ Designed to run locally on macOS (or any desktop browser) with zero cloud depend
 1. **Install dependencies:**
    ```bash
    npm install
+
+## Project Structure
+
+spare-parts-pos/
+├── public/
+│   └── master-parts.csv           160+ Indian 2-wheeler spare parts & tyres starter CSV
+├── src/
+│   ├── components/
+│   │   ├── inventory/
+│   │   │   ├── CsvImport.jsx      Native CSV parser & one-click master catalogue loader
+│   │   │   ├── ItemModal.jsx      Add/Edit part modal with barcode pre-fill
+│   │   │   └── StockTable.jsx     Searchable stock table with live barcode restock
+│   │   ├── invoice/
+│   │   │   └── PdfGenerator.js    A5/A4 PDF invoice generator with shop watermark
+│   │   ├── ledger/
+│   │   │   └── UdhaarLedger.jsx   Mechanic & customer credit balance tracker
+│   │   └── pos/
+│   │       ├── CartTable.jsx      Active billing cart with quantity & tier controls
+│   │       ├── CheckoutModal.jsx  Post-sale WhatsApp share & PDF download modal
+│   │       └── FastSearch.jsx     Global barcode scanner & bike-model search
+│   ├── db/
+│   │   ├── backupService.js       Full IndexedDB JSON export/restore
+│   │   └── database.js            Dexie.js schema (items, customers, invoices)
+│   └── App.jsx                    Main POS layout, live billing watermark & navigation
+└── package.json
