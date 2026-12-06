@@ -7,7 +7,7 @@ Designed to run locally on macOS (or any desktop browser) with zero cloud depend
 
 ## Key Features
 
-- Fast Counter Billing (POS):** Instant search by bike/scooter model, tyre size, OEM part number, rack location, or barcode.
+- Fast Counter Billing (POS): Instant search by bike/scooter model, tyre size, OEM part number, rack location, or barcode.
 - Dual Pricing Tiers:** One-click toggle between **Retail (Customer)** and **Wholesale (Mechanic/Garage)** rates.
 - Hardware & Phone Barcode Scanning:** Global keyboard-wedge listener supporting both `Enter` and `Tab` suffixes (works with physical USB/Bluetooth scanners or smartphone camera apps like *Barcode to PC*).
 - 2,000+ SKU Inventory & Bulk CSV Import:** Native RFC-4180 CSV parser to import distributor price lists, plus a one-click starter catalogue of 160+ Indian 2-wheeler parts, tyres, oils, and batteries.
@@ -27,7 +27,7 @@ Designed to run locally on macOS (or any desktop browser) with zero cloud depend
 
 ## Local Setup & Running
 
-1. **Install dependencies:**
+1. Install dependencies:
    ```bash
    npm install
 
