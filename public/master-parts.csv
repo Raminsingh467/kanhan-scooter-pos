@@ -1,0 +1,177 @@
+part_number,barcode,item_name,brand,category,compatible_models,rack_location,purchase_price,retail_price,wholesale_price,stock_qty,min_stock_alert
+MRF-909012-TL,,Zapper FG 90/90-12 Tubeless Tyre,MRF,Tyre,"Activa 3G/4G/5G/6G, Jupiter, Access 125, Maestro",TYRE-1,1080,1350,1200,0,4
+CEAT-909012-TL,,Milaze X3 90/90-12 Tubeless Tyre,CEAT,Tyre,"Activa 3G/4G/5G/6G, Jupiter, Dio, Pleasure",TYRE-1,1020,1290,1140,0,4
+TVS-909012-TL,,Eurogrip Bee Connect 90/90-12 Tubeless,TVS,Tyre,"Activa, Jupiter, Access 125, Ray ZR",TYRE-1,990,1240,1100,0,4
+MRF-9010010-TL,,Zapper 90/100-10 Tubeless Tyre,MRF,Tyre,"Activa 110, Dio, Jupiter Rear, Access 125 Rear",TYRE-1,990,1250,1100,0,4
+TVS-9010010-TT,,Eurogrip 90/100-10 Tube Type Tyre,TVS,Tyre,"Activa Old, Scooty Pep+, Pleasure, Kinetic",TYRE-1,860,1100,960,0,3
+CEAT-9010010-TL,,Zoom D 90/100-10 Tubeless Tyre,CEAT,Tyre,"Activa 3G/4G/5G/6G Rear, Dio, Pleasure+",TYRE-1,950,1190,1050,0,4
+MRF-1008012-TL,,Zapper FG 100/80-12 Tubeless Front,MRF,Tyre,"TVS Ntorq 125, Aprilia SR 125, Burgman Street",TYRE-1,1180,1480,1310,0,3
+TVS-1108012-TL,,Remora 110/80-12 Tubeless Rear,TVS,Tyre,"TVS Ntorq 125 Rear, Jupiter 125",TYRE-1,1280,1590,1410,0,3
+CEAT-27518-TT,,Secura Zoom 2.75-18 Rear Tyre,CEAT,Tyre,"Splendor Plus, Passion Pro, HF Deluxe, Platina, CT100",TYRE-2,1290,1620,1440,0,4
+MRF-27518-TT,,Nylogrip Plus 2.75-18 Rear Tyre,MRF,Tyre,"Splendor, HF Deluxe, CD Dawn, Shine Rear",TYRE-2,1340,1680,1490,0,4
+TVS-27518-TT,,Att 230 2.75-18 Tube Type Tyre,TVS,Tyre,"Splendor, HF Deluxe, Star City, Radeon, Platina",TYRE-2,1210,1520,1350,0,4
+MRF-27518-TL,,Zapper FS 2.75-18 Tubeless Front,MRF,Tyre,"Splendor Plus i3S, Glamour, Super Splendor, Shine",TYRE-2,1320,1650,1460,0,4
+CEAT-8010018-TL,,Milaze X3 80/100-18 Tubeless Tyre,CEAT,Tyre,"CB Shine, SP 125, Glamour, Passion XPro, Livo",TYRE-2,1350,1690,1500,0,4
+MRF-8010018-TL,,Nylogrip Zapper 80/100-18 Tubeless,MRF,Tyre,"CB Shine, SP 125, Unicorn Front, Dream Yuga",TYRE-2,1410,1760,1560,0,4
+MRF-27517-TT,,Nylogrip Zapper 2.75-17 Front Tyre,MRF,Tyre,"Pulsar 150, Discover 125, Apache RTR 160",TYRE-2,1220,1540,1360,0,3
+CEAT-27517-TL,,Zoom Plus F 2.75-17 Tubeless Front,CEAT,Tyre,"Pulsar 150, Pulsar 180, Discover 125/150",TYRE-2,1280,1600,1420,0,3
+MRF-1009017-TL,,Masseter FX 100/90-17 Tubeless Rear,MRF,Tyre,"Pulsar 150, Pulsar 180, Hornet, Apache RTR",TYRE-3,1890,2350,2100,0,2
+CEAT-1009017-TL,,Zoom Rad X1 100/90-17 Tubeless Rear,CEAT,Tyre,"Pulsar 150, Pulsar 180, Discover 150",TYRE-3,1820,2260,2020,0,2
+CEAT-1009018-TL,,Zoom Plus 100/90-18 Tubeless Rear,CEAT,Tyre,"Honda Unicorn 150, Unicorn 160, CB Trigger",TYRE-3,1920,2390,2140,0,2
+MRF-1009018-TL,,Zapper Y 100/90-18 Tubeless Rear,MRF,Tyre,"Honda Unicorn, CB Trigger, Achiever",TYRE-3,1980,2450,2200,0,2
+MRF-1008017-TL,,Zapper FY1 100/80-17 Tubeless Front,MRF,Tyre,"Yamaha FZ, FZS, Gixxer 150, Pulsar NS160/NS200",TYRE-3,1790,2220,1980,0,2
+MRF-1307017-TL,,Masseter X 130/70-17 Tubeless Rear,MRF,Tyre,"Pulsar NS200, Pulsar 220F, Apache RTR 200",TYRE-3,2450,3050,2720,0,2
+MRF-1406017-TL,,Revz FC1 140/60-17 Tubeless Radial,MRF,Tyre,"Yamaha FZ, FZS, Gixxer 150, R15",TYRE-3,2650,3250,2900,0,2
+CEAT-32519-TT,,Secura Zoom 3.25-19 Front Tyre,CEAT,Tyre,"Royal Enfield Classic 350, Bullet 350, Electra",TYRE-3,1780,2220,1980,0,2
+MRF-35019-TT,,Nylogrip Zapper 3.50-19 Rear Tyre,MRF,Tyre,"Royal Enfield Classic 350, Bullet 350",TYRE-3,2150,2680,2390,0,2
+CEAT-TUBE-9010010,,Butyl Tube 90/100-10,CEAT,Tube,"Activa, Dio, Pleasure, Scooty Pep+",TUBE-1,175,250,205,0,6
+MRF-TUBE-909012,,Butyl Tube 90/90-12,MRF,Tube,"Activa 125, Jupiter, Access 125, Maestro",TUBE-1,195,275,225,0,6
+MRF-TUBE-27518,,Butyl Tube 2.75/3.00-18,MRF,Tube,"Splendor, Shine, Passion, HF Deluxe, Platina",TUBE-1,210,295,245,0,8
+CEAT-TUBE-27518,,Butyl Tube 2.75/3.00-18,CEAT,Tube,"Splendor, Shine, Passion, HF Deluxe, CT100",TUBE-1,195,275,225,0,8
+MRF-TUBE-27517,,Butyl Tube 2.75/3.00-17,MRF,Tube,"Pulsar, Discover, Unicorn, Apache",TUBE-1,205,290,240,0,6
+MRF-TUBE-32519,,Butyl Tube 3.25/3.50-19,MRF,Tube,"Royal Enfield Classic 350, Bullet 350",TUBE-1,290,395,335,0,4
+HERO-06430-KTC,,Rear Brake Shoe Set Genuine,Hero Genuine,Part,"Splendor Plus, HF Deluxe, Passion, Glamour",RACK-A1,145,220,175,0,8
+HON-06430-KWP,,Front/Rear Brake Shoe Set Genuine,Honda Genuine,Part,"Activa 3G/4G/5G/6G, Dio, Aviator, Jupiter",RACK-A1,165,245,195,0,8
+TVS-K6320180,,Rear Brake Shoe Set Genuine,TVS Genuine,Part,"TVS Jupiter, Wego, Scooty Zest, Star City",RACK-A1,155,230,185,0,6
+BAJ-36DS1501,,Rear Brake Shoe Set Genuine,Bajaj Genuine,Part,"Pulsar 150, Platina 100, CT100, Discover",RACK-A1,150,225,180,0,6
+ASK-BS-SPL,,Aftermarket Brake Shoe Set Splendor,ASK,Part,"Splendor Plus, HF Deluxe, Passion Pro, CD100",RACK-A1,95,160,120,0,10
+ASK-BS-ACT,,Aftermarket Brake Shoe Set Activa,ASK,Part,"Activa, Dio, Maestro, Pleasure, Access",RACK-A1,105,175,130,0,10
+BAJ-36DU1007,,Front Disc Brake Pad Set Genuine,Bajaj Genuine,Part,"Pulsar 150, Pulsar 180, Pulsar 220, Discover 125",RACK-A1,185,275,220,0,6
+HON-06455-KSP,,Front Disc Brake Pad Set Genuine,Honda Genuine,Part,"CB Shine, SP 125, Unicorn, Hornet, Livo",RACK-A1,210,310,250,0,6
+TVS-N9111290,,Front Disc Brake Pad Set Genuine,TVS Genuine,Part,"Apache RTR 160, Apache RTR 180, Ntorq 125",RACK-A1,220,325,260,0,6
+HERO-06455-KTR,,Front Disc Brake Pad Set Genuine,Hero Genuine,Part,"Glamour Disc, Super Splendor, Xtreme 160R",RACK-A1,195,290,235,0,5
+ASK-DP-PUL,,Aftermarket Disc Brake Pad Set Pulsar,ASK,Part,"Pulsar 150/180/220, Apache RTR, Discover",RACK-A1,120,195,145,0,8
+ASK-DP-SHN,,Aftermarket Disc Brake Pad Set Shine,ASK,Part,"CB Shine, SP 125, Unicorn, Glamour",RACK-A1,125,200,150,0,8
+RE-594575,,Rear Disc Brake Pad Set Genuine,Royal Enfield,Part,"Classic 350, Thunderbird 350, Meteor 350",RACK-A1,340,480,395,0,4
+HON-17210-KWP,,Viscous Air Filter Element,Honda Genuine,Part,"Activa 3G, Activa 4G, Activa 5G, Aviator",RACK-A2,160,245,195,0,6
+HON-17210-K0L,,Air Filter Element BS6,Honda Genuine,Part,"Activa 6G, Activa 125 BS6, Dio BS6",RACK-A2,185,275,220,0,6
+HERO-17211-KWA,,Air Filter Element Viscous,Hero Genuine,Part,"Splendor Plus, HF Deluxe, Passion Pro",RACK-A2,140,215,170,0,8
+HERO-17211-KTC,,Air Filter Element Old Model,Hero Genuine,Part,"Splendor Old, CD Deluxe, Dawn",RACK-A2,115,180,140,0,5
+HON-17211-KTE,,Air Filter Element Shine,Honda Genuine,Part,"CB Shine, Shine SP, Dream Yuga, Livo",RACK-A2,175,260,210,0,6
+HON-17211-KSP,,Air Filter Element Unicorn,Honda Genuine,Part,"CB Unicorn 150, Unicorn 160, Trigger",RACK-A2,190,285,230,0,5
+BAJ-DK101237,,Air Filter Element Pulsar,Bajaj Genuine,Part,"Pulsar 150, Pulsar 180, Pulsar 220",RACK-A2,155,235,185,0,6
+BAJ-PF581014,,Air Filter Element Platina/CT100,Bajaj Genuine,Part,"Platina 100, CT100, Discover 100",RACK-A2,125,190,150,0,6
+TVS-K6040380,,Air Filter Element Jupiter,TVS Genuine,Part,"TVS Jupiter, Wego, Zest 110",RACK-A2,150,225,180,0,6
+TVS-N9041140,,Air Filter Element Apache,TVS Genuine,Part,"Apache RTR 160, Apache RTR 180",RACK-A2,180,270,215,0,5
+SUZ-13780-33G,,Air Filter Element Access,Suzuki Genuine,Part,"Access 125, Burgman Street 125",RACK-A2,170,255,205,0,6
+RE-574107,,Air Filter Element Classic 350,Royal Enfield,Part,"Classic 350, Bullet 350 UCE",RACK-A2,210,310,250,0,4
+HON-15412-KSP,,Engine Oil Filter Element,Honda Genuine,Part,"Unicorn, Hornet, Shine SP, CBR 150",RACK-A2,65,110,85,0,8
+BAJ-JG571014,,Engine Oil Filter Element,Bajaj Genuine,Part,"Pulsar NS200, Dominar, Avenger, Discover",RACK-A2,70,115,90,0,8
+TVS-M1080510,,Engine Oil Filter Element,TVS Genuine,Part,"Apache RTR 160/180/200, Star City+",RACK-A2,65,110,85,0,6
+RE-575139,,Engine Oil Filter with O-Ring,Royal Enfield,Part,"Classic 350, Bullet 350, Meteor 350",RACK-A2,95,150,115,0,6
+NGK-CPR8EA9,,Spark Plug Long Reach,NGK,Part,"Activa 3G/4G/5G/6G, Shine, Unicorn, Jupiter, Access",RACK-B1,95,145,115,0,12
+NGK-CR7HSA,,Spark Plug Short Reach,NGK,Part,"Splendor Plus, HF Deluxe, Passion, Platina, CT100",RACK-B1,85,130,105,0,12
+NGK-CPR9EA9,,Spark Plug High Heat,NGK,Part,"Pulsar 150/180/220, Apache RTR, Yamaha FZ",RACK-B1,105,160,125,0,10
+BOSCH-UR4AC,,Spark Plug Standard,Bosch,Part,"Splendor, CD100, Boxer, Star City, XL100",RACK-B1,75,120,95,0,10
+CHAMP-PRZ9HC,,Spark Plug Twin Spark,Champion,Part,"Pulsar Twin Spark, Discover 125/150",RACK-B1,85,135,105,0,10
+HERO-22870-KTC,,Clutch Cable Assembly Genuine,Hero Genuine,Part,"Splendor Plus, HF Deluxe, Passion Pro",RACK-B2,85,135,105,0,6
+HERO-22870-KTR,,Clutch Cable Assembly Glamour,Hero Genuine,Part,"Glamour, Super Splendor",RACK-B2,95,150,115,0,5
+HON-22870-KTE,,Clutch Cable Assembly Genuine,Honda Genuine,Part,"CB Shine, SP 125, Livo, Dream Yuga",RACK-B2,110,170,135,0,6
+HON-22870-KSP,,Clutch Cable Assembly Unicorn,Honda Genuine,Part,"CB Unicorn 150, Hornet 160R",RACK-B2,120,185,145,0,5
+BAJ-DH191008,,Clutch Cable Assembly Pulsar,Bajaj Genuine,Part,"Pulsar 150, Pulsar 180, Pulsar 220",RACK-B2,105,165,130,0,6
+BAJ-PF191004,,Clutch Cable Assembly Platina,Bajaj Genuine,Part,"Platina 100, CT100, Discover 100",RACK-B2,85,135,105,0,5
+TVS-N9170420,,Clutch Cable Assembly Apache,TVS Genuine,Part,"Apache RTR 160, Apache RTR 180",RACK-B2,115,175,140,0,5
+RE-592612,,Clutch Cable Heavy Duty,Royal Enfield,Part,"Classic 350, Bullet 350",RACK-B2,155,235,185,0,4
+HON-17910-KWP,,Accelerator / Throttle Cable,Honda Genuine,Part,"Activa 3G, Activa 4G, Activa 5G, Dio",RACK-B2,115,175,140,0,6
+HON-17910-K0L,,Accelerator Cable Dual BS6,Honda Genuine,Part,"Activa 6G, Activa 125 BS6",RACK-B2,165,250,195,0,5
+HERO-17910-KWA,,Accelerator Cable Assembly,Hero Genuine,Part,"Splendor Plus, HF Deluxe, Passion",RACK-B2,80,125,100,0,6
+BAJ-DH191012,,Accelerator Cable Assembly,Bajaj Genuine,Part,"Pulsar 150, Pulsar 180, Discover",RACK-B2,95,145,115,0,5
+TVS-K6170290,,Accelerator Cable Assembly,TVS Genuine,Part,"TVS Jupiter, Wego, Scooty Zest",RACK-B2,110,170,135,0,5
+HON-43450-KWP,,Rear Brake Cable Assembly,Honda Genuine,Part,"Activa 3G/4G/5G/6G, Dio, Aviator",RACK-B2,125,190,155,0,6
+HON-45450-KWP,,Front Brake Cable Assembly,Honda Genuine,Part,"Activa 3G/4G/5G/6G, Dio, Aviator",RACK-B2,115,175,140,0,6
+HERO-45450-KTC,,Front Brake Cable Assembly,Hero Genuine,Part,"Splendor Plus, HF Deluxe, Passion",RACK-B2,80,125,100,0,5
+TVS-K6170310,,Rear Brake Cable Assembly,TVS Genuine,Part,"TVS Jupiter, Wego",RACK-B2,120,185,145,0,5
+HON-44830-KWP,,Speedometer Cable Assembly,Honda Genuine,Part,"Activa 3G/4G/5G, Shine, Unicorn",RACK-B2,95,150,115,0,6
+HERO-44830-KTC,,Speedometer Cable Assembly,Hero Genuine,Part,"Splendor Plus, Passion Pro, HF Deluxe",RACK-B2,80,130,100,0,6
+BAJ-DH191020,,Speedometer Cable Assembly,Bajaj Genuine,Part,"Pulsar 150, Platina, CT100, Discover",RACK-B2,90,140,110,0,5
+ROLON-CSK-SPL,,Chain & Sprocket Kit (420-108L),Rolon,Part,"Splendor Plus, HF Deluxe, Passion Pro, CD100",RACK-C1,490,695,570,0,4
+ROLON-CSK-GLM,,Chain & Sprocket Kit (428-120L),Rolon,Part,"Hero Glamour, Super Splendor",RACK-C1,580,810,670,0,3
+ROLON-CSK-SHN,,Chain & Sprocket Kit (428-124L),Rolon,Part,"Honda CB Shine, SP 125, Dream Yuga, Livo",RACK-C1,640,890,740,0,4
+ROLON-CSK-UNI,,Chain & Sprocket Kit (428-132L),Rolon,Part,"Honda Unicorn 150, Hornet 160R",RACK-C1,790,1090,910,0,3
+ROLON-CSK-PUL,,Chain & Sprocket Kit (428-130L),Rolon,Part,"Bajaj Pulsar 150, Pulsar 180",RACK-C1,760,1050,870,0,4
+ROLON-CSK-PLT,,Chain & Sprocket Kit (420-112L),Rolon,Part,"Bajaj Platina 100, CT100, Discover 100",RACK-C1,510,720,590,0,3
+ROLON-CSK-APA,,Chain & Sprocket Kit (428-130L),Rolon,Part,"TVS Apache RTR 160, Apache RTR 180",RACK-C1,780,1080,895,0,3
+ROLON-CSK-FZ,,Chain & Sprocket Kit (428-132L),Rolon,Part,"Yamaha FZ, FZS, Fazer 150",RACK-C1,840,1160,960,0,2
+ROLON-CSK-RE350,,Chain & Sprocket Kit (520-102L),Rolon,Part,"Royal Enfield Classic 350, Bullet 350",RACK-C1,1150,1550,1320,0,2
+MK-CP-SPL,,Clutch Plate Set (4 Plates),MK,Part,"Splendor Plus, HF Deluxe, Passion, Glamour",RACK-C2,165,260,205,0,4
+FCC-CP-SHN,,Clutch Plate Set (4 Plates),FCC,Part,"Honda CB Shine, SP 125, Unicorn 150",RACK-C2,240,360,285,0,4
+BAJ-36DH4015,,Clutch Plate Set (5 Plates),Bajaj Genuine,Part,"Pulsar 150, Pulsar 180, Avenger 150",RACK-C2,340,495,400,0,3
+TVS-N9070450,,Clutch Plate Set (5 Plates),TVS Genuine,Part,"Apache RTR 160, Apache RTR 180",RACK-C2,330,480,390,0,3
+RE-570142,,Clutch Plate Set (7 Plates),Royal Enfield,Part,"Classic 350, Bullet 350 UCE",RACK-C2,580,820,670,0,2
+MINDA-FORK-31,,Front Fork Oil Seal Pair (31x43x10.3),Uno Minda,Part,"Pulsar 150, Unicorn, Shine, Splendor, Glamour",RACK-C3,55,95,70,0,10
+MINDA-FORK-27,,Front Fork Oil Seal Pair (27x39x10.5),Uno Minda,Part,"Activa, Dio, Jupiter, Access, Pleasure",RACK-C3,50,90,65,0,10
+MINDA-FORK-37,,Front Fork Oil Seal Pair (37x50x11),Uno Minda,Part,"Pulsar 220, NS200, Apache RTR 200, FZ",RACK-C3,75,125,95,0,6
+GABRIEL-FORK-OIL,,Front Fork Oil 175ml Bottle,Gabriel,Oil,"Universal All Bikes & Scooters Front Forks",RACK-C3,65,105,80,0,12
+SKF-BRG-6201,,Wheel Bearing 6201 2RS,SKF,Part,"Activa, Splendor, Shine, Pulsar Front Wheel",RACK-C3,75,120,90,0,12
+SKF-BRG-6202,,Wheel Bearing 6202 2RS,SKF,Part,"Splendor, Shine, Passion Rear Wheel",RACK-C3,85,135,105,0,12
+SKF-BRG-6301,,Wheel Bearing 6301 2RS,SKF,Part,"Activa Rear, Pulsar, Unicorn, Apache Wheel",RACK-C3,95,150,115,0,10
+SKF-BRG-6004,,Sprocket Hub Bearing 6004 2RS,SKF,Part,"Splendor, Shine, Pulsar, Unicorn Sprocket Hub",RACK-C3,115,180,140,0,8
+MINDA-CONE-SPL,,Handle Steering Cone Set,Uno Minda,Part,"Splendor Plus, HF Deluxe, Passion, Glamour",RACK-C3,165,255,195,0,5
+MINDA-CONE-ACT,,Handle Steering Cone Set,Uno Minda,Part,"Activa 3G/4G/5G/6G, Dio, Aviator, Jupiter",RACK-C3,185,280,220,0,5
+MINDA-CONE-PUL,,Handle Steering Cone Set,Uno Minda,Part,"Pulsar 150, Pulsar 180, Discover, Unicorn",RACK-C3,210,320,250,0,4
+BANDO-BELT-ACT,,CVT Drive V-Belt Genuine,Bando,Part,"Activa 3G, Activa 4G, Activa 5G, Dio",RACK-C2,320,460,375,0,5
+BANDO-BELT-ACT6G,,CVT Drive V-Belt BS6,Bando,Part,"Activa 6G, Activa 125 BS6, Dio BS6",RACK-C2,380,540,440,0,4
+TVS-K6080410,,CVT Drive V-Belt Jupiter,TVS Genuine,Part,"TVS Jupiter, Wego, Scooty Zest 110",RACK-C2,340,485,395,0,4
+SUZ-27601-33G,,CVT Drive V-Belt Access 125,Suzuki Genuine,Part,"Suzuki Access 125, Burgman Street 125",RACK-C2,390,550,450,0,4
+HON-22123-KWP,,Clutch Roller Weight Set (6 Pcs),Honda Genuine,Part,"Activa 3G/4G/5G/6G, Dio, Aviator",RACK-C2,135,210,165,0,6
+HON-22535-KWP,,Centrifugal Clutch Shoe Assembly,Honda Genuine,Part,"Activa 3G/4G/5G, Dio, Jupiter",RACK-C2,480,690,560,0,3
+MINDA-HS1-35W,,Headlight Halogen Bulb 12V 35/35W HS1,Uno Minda,Part,"Activa, Splendor, Shine, Pulsar, Jupiter, Access",RACK-B3,65,110,85,0,15
+PHILIPS-H4-60W,,Headlight Halogen Bulb 12V 60/55W H4,Philips,Part,"Pulsar 220, Apache, Unicorn, Royal Enfield",RACK-B3,115,180,140,0,10
+MINDA-LED-H4,,LED Headlight Bulb 12V White High/Low,Uno Minda,Part,"Universal All Bikes & Scooters",RACK-B3,260,420,320,0,8
+MINDA-TAIL-12V,,Tail / Brake Light Dual Filament Bulb 12V,Uno Minda,Part,"Universal All Bikes & Scooters",RACK-B3,18,35,25,0,25
+MINDA-IND-12V,,Indicator Bulb 12V 10W Amber/Clear,Uno Minda,Part,"Universal All Bikes & Scooters",RACK-B3,12,25,18,0,30
+MINDA-12V-HORN,,12V Disc Horn Single Tone,Uno Minda,Part,"Universal All Bikes & Scooters",RACK-B3,115,185,140,0,8
+ROOTS-WINDTONE,,Windtone Dual Horn Set 12V,Roots,Part,"Pulsar, Apache, Unicorn, Royal Enfield, FZ",RACK-B3,380,550,440,0,4
+MINDA-FLASHER,,12V Electronic Indicator Flasher Relay,Uno Minda,Part,"Universal All Bikes & Scooters",RACK-B3,45,80,60,0,10
+MINDA-SELF-RLY,,12V Starter / Self Relay Switch,Uno Minda,Part,"Activa, Splendor, Shine, Pulsar, Jupiter",RACK-B3,110,175,135,0,8
+VARROC-RR-SPL,,Regulator Rectifier (RR Unit),Varroc,Part,"Splendor Plus, HF Deluxe, Passion Pro",RACK-B3,240,360,285,0,4
+VARROC-RR-ACT,,Regulator Rectifier (RR Unit),Varroc,Part,"Activa 3G/4G/5G, Dio, Aviator",RACK-B3,290,430,340,0,4
+VARROC-CDI-SPL,,CDI Ignition Unit DC,Varroc,Part,"Splendor Plus, Passion Pro, HF Deluxe",RACK-B3,340,495,395,0,3
+MINDA-IGN-SPL,,Ignition Lock Key Set (2 Keys),Uno Minda,Part,"Splendor Plus, HF Deluxe, Passion Pro",RACK-B3,220,330,260,0,4
+MINDA-IGN-ACT,,Ignition Shutter Lock Set Complete,Uno Minda,Part,"Activa 3G, Activa 4G, Activa 5G",RACK-B3,360,520,420,0,4
+MINDA-IGN-PUL,,Ignition Lock Set Complete,Uno Minda,Part,"Pulsar 150, Pulsar 180",RACK-B3,390,560,455,0,3
+MINDA-SW-LH-SPL,,Handlebar Left Switch Assembly,Uno Minda,Part,"Splendor Plus, HF Deluxe, Passion",RACK-B3,185,280,220,0,4
+MINDA-SW-RH-ACT,,Handlebar Self Start Switch Button,Uno Minda,Part,"Activa, Dio, Shine, Unicorn, Jupiter",RACK-B3,35,65,45,0,15
+MINDA-BRK-SW,,Front Disc Brake Stop Light Switch,Uno Minda,Part,"Pulsar, Shine, Unicorn, Apache, FZ",RACK-B3,30,55,40,0,15
+MINDA-IND-SPL,,Side Indicator Blinker Assembly,Uno Minda,Part,"Splendor Plus, HF Deluxe, Passion Pro",RACK-B3,65,110,80,0,10
+MINDA-IND-PUL,,Flexible Side Indicator Assembly,Uno Minda,Part,"Pulsar 150/180/220, NS200, Discover",RACK-B3,95,155,115,0,8
+FIE-MIRROR-SPL,,Side Rear View Mirror Pair,Fiem,Part,"Splendor Plus, HF Deluxe, Passion, Shine",RACK-D1,145,220,175,0,6
+FIE-MIRROR-ACT,,Side Rear View Mirror Pair,Fiem,Part,"Activa 3G/4G/5G/6G, Dio, Jupiter, Access",RACK-D1,165,250,195,0,6
+FIE-MIRROR-PUL,,Side Rear View Mirror Pair,Fiem,Part,"Pulsar 150, Pulsar 180, Discover, Apache",RACK-D1,195,295,230,0,5
+HERO-CLUTCH-LVR,,Left Clutch Lever Aluminium,Hero Genuine,Part,"Splendor Plus, HF Deluxe, Passion, Glamour",RACK-D1,55,95,70,0,10
+HERO-BRAKE-LVR,,Right Front Brake Lever Drum,Hero Genuine,Part,"Splendor Plus, HF Deluxe, Passion",RACK-D1,55,95,70,0,10
+HON-BRAKE-LVR,,Right Disc Brake Lever,Honda Genuine,Part,"CB Shine, SP 125, Unicorn, Hornet",RACK-D1,85,140,105,0,8
+HON-ACT-LVR-LH,,Left Rear Brake Lever Activa,Honda Genuine,Part,"Activa 3G/4G/5G/6G, Dio, Aviator",RACK-D1,75,125,95,0,8
+BAJ-DISC-LVR,,Right Disc Brake Lever Pulsar,Bajaj Genuine,Part,"Pulsar 150, Pulsar 180, Pulsar 220, Apache",RACK-D1,90,145,110,0,8
+HERO-FOOT-RUB,,Rider Footrest Rubber Pair,Hero Genuine,Part,"Splendor, HF Deluxe, Passion, Glamour, Shine",RACK-D1,45,80,60,0,12
+HON-GRIP-SET,,Handlebar Rubber Grip Set,Honda Genuine,Part,"Activa, Dio, Shine, Splendor, Universal",RACK-D1,60,105,75,0,10
+EXIDE-XLTZ4,,12V 4Ah Maintenance Free Battery,Exide,Battery,"Activa, Jupiter, Access, Splendor Self, Shine",BATT-1,780,1050,890,0,4
+AMARON-APBTZ4L,,12V 4Ah Pro Bike Rider Battery,Amaron,Battery,"Activa, Dio, Pleasure, Splendor, Passion",BATT-1,810,1090,920,0,4
+EXIDE-XLTZ5,,12V 5Ah Maintenance Free Battery,Exide,Battery,"Unicorn, Pulsar 150, Apache RTR, FZ",BATT-1,940,1250,1060,0,3
+AMARON-APBTZ5L,,12V 5Ah Pro Bike Rider Battery,Amaron,Battery,"Unicorn, Hornet, Pulsar 150, Apache 160",BATT-1,970,1290,1090,0,3
+EXIDE-XLTZ7,,12V 7Ah Maintenance Free Battery,Exide,Battery,"Pulsar 180/220, NS200, Karizma, Avenger",BATT-1,1240,1620,1390,0,2
+EXIDE-12XL9B,,12V 9Ah Maintenance Free Battery,Exide,Battery,"Royal Enfield Classic 350, Bullet 350 ES",BATT-1,1480,1920,1660,0,2
+CAS-10W30-800,,Activ 10W-30 4T Scooter/Bike Oil 800ml,Castrol,Oil,"Activa, Dio, Jupiter, Access, Maestro",OIL-1,275,365,310,0,12
+CAS-20W40-900,,Activ 20W-40 4T Engine Oil 900ml,Castrol,Oil,"Splendor, Passion, HF Deluxe, Platina, Shine",OIL-1,295,390,335,0,12
+CAS-20W40-1L,,Activ 20W-40 4T Engine Oil 1L,Castrol,Oil,"Unicorn, Glamour, Discover, Star City",OIL-1,325,425,365,0,10
+CAS-POWER1-1L,,Power1 Cruise 20W-50 4T Oil 1L,Castrol,Oil,"Pulsar 150/180/220, Apache, Avenger",OIL-1,385,495,430,0,8
+MOTUL-3100-1L,,3100 Gold 20W-50 4T Engine Oil 1L,Motul,Oil,"Pulsar 150/180/220, Apache, Unicorn, Bullet",OIL-1,380,495,430,0,8
+MOTUL-5100-1L,,5100 Technosynthese 15W-50 1L,Motul,Oil,"Royal Enfield Classic 350, Bullet, Himalayan",OIL-1,490,640,550,0,6
+MOTUL-SCOOT-800,,Scooter Expert LE 10W-30 800ml,Motul,Oil,"Activa 6G, Jupiter, Access 125, Ntorq",OIL-1,290,385,325,0,10
+SERVO-4T-900,,Servo 4T Zoom 20W-40 Engine Oil 900ml,Servo,Oil,"Splendor, CT100, Platina, Star City, XL100",OIL-1,245,330,280,0,12
+HERO-4T-900,,Hero Genuine 10W-30 4T Plus Oil 900ml,Hero Genuine,Oil,"Splendor Plus, HF Deluxe, Glamour, Xtreme",OIL-1,270,355,305,0,10
+HON-4T-800,,Honda Genuine 10W-30 4T Oil 800ml,Honda Genuine,Oil,"Activa 3G/4G/5G/6G, Dio, Aviator, Shine",OIL-1,275,360,310,0,10
+HON-GEAR-120,,Scooter Transmission Gear Oil 120ml,Honda Genuine,Oil,"Activa, Dio, Jupiter, Access 125, Ntorq",OIL-1,45,75,55,0,15
+MOTUL-C1-C2,,Chain Clean & Chain Lube Combo Spray,Motul,Oil,"Pulsar, Apache, FZ, R15, Royal Enfield",OIL-1,340,460,390,0,6
+ROLON-LUBE-150,,Chain Lube Spray 150ml,Rolon,Oil,"All Motorcycles & Open Chain Bikes",OIL-1,135,195,155,0,10
+DOT3-BRAKE-100,,DOT-3 / DOT-4 Disc Brake Fluid 100ml,TVS Girling,Oil,"All Disc Brake Bikes & Scooters",OIL-1,45,75,55,0,12
+ABRO-CARB-CLN,,Carburetor & Throttle Body Cleaner Spray,Abro,Oil,"Universal All Bikes & Scooters",OIL-1,145,220,170,0,6
+ANABOND-666,,RTV Silicone Gasket Maker Tube,Anabond,Part,"Universal Engine Packing & Sealant",RACK-D2,45,75,55,0,12
+M-SEAL-50G,,Epoxy Compound 50g Pack,Pidilite,Part,"Universal Quick Repair",RACK-D2,22,35,28,0,12
+MINDA-FUSE-10A,,Blade Fuse Set (10A / 15A / 20A),Uno Minda,Part,"Universal All Bikes & Scooters",RACK-B3,5,15,8,0,40
+BAJ-CARB-DIA,,Carburetor Slide Diaphragm Assembly,Bajaj Genuine,Part,"Pulsar 150, Pulsar 180, Discover 125",RACK-D2,195,295,230,0,4
+HON-FUEL-COCK,,Petrol Fuel Cock / Tap Assembly,Honda Genuine,Part,"Activa Old, Shine, Unicorn, Splendor",RACK-D2,165,250,195,0,5
+HERO-FUEL-FLT,,Inline Petrol Fuel Filter,Hero Genuine,Part,"Universal Carburetor Bikes",RACK-D2,20,40,25,0,20
+END-SHOCK-SPL,,Rear Shock Absorber Pair Hydraulic,Endurance,Part,"Splendor Plus, HF Deluxe, Passion Pro",RACK-E1,1150,1550,1320,0,2
+END-SHOCK-ACT,,Rear Mono Shock Absorber Activa,Endurance,Part,"Activa 3G/4G/5G/6G, Dio, Aviator",RACK-E1,680,940,780,0,3
+END-SHOCK-PUL,,Rear Nitrox Shock Absorber Pair,Endurance,Part,"Pulsar 150, Pulsar 180",RACK-E1,1850,2450,2100,0,2
