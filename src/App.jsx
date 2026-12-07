@@ -40,6 +40,7 @@ export default function App() {
 
   const [itemModalOpen, setItemModalOpen] = useState(false);
   const [editingItem, setEditingItem] = useState(null);
+  const [cloningItem, setCloningItem] = useState(null);
   const [prefillBarcode, setPrefillBarcode] = useState('');
   const [csvModalOpen, setCsvModalOpen] = useState(false);
 
@@ -208,7 +209,7 @@ export default function App() {
                 KANHAN SCOOTER
               </span>
               <span className="text-[11px] bg-slate-800 border border-slate-700 px-2 py-0.5 rounded text-slate-300">
-                
+                Offline • Non-GST
               </span>
             </div>
             <div className="text-[11px] text-slate-400">
@@ -426,11 +427,19 @@ export default function App() {
               items={items}
               onOpenAdd={(scannedCode = '') => {
                 setEditingItem(null);
+                setCloningItem(null);
                 setPrefillBarcode(typeof scannedCode === 'string' ? scannedCode : '');
                 setItemModalOpen(true);
               }}
               onOpenEdit={(item) => {
                 setEditingItem(item);
+                setCloningItem(null);
+                setPrefillBarcode('');
+                setItemModalOpen(true);
+              }}
+              onOpenClone={(item) => {
+                setEditingItem(null);
+                setCloningItem(item);
                 setPrefillBarcode('');
                 setItemModalOpen(true);
               }}
@@ -439,9 +448,11 @@ export default function App() {
             <ItemModal
               isOpen={itemModalOpen}
               editItem={editingItem}
+              cloneItem={cloningItem}
               prefillBarcode={prefillBarcode}
               onClose={() => {
                 setItemModalOpen(false);
+                setCloningItem(null);
                 setPrefillBarcode('');
               }}
             />
